@@ -2,8 +2,8 @@
 
 :root {
   /* Fonts: the names must match the embed code in index.html */
-  --font-heading: "Fraunces", serif;
-  --font-body: "Inter", sans-serif;
+  --font-heading: "Merriweather", serif;
+  --font-body: "Ubuntu", sans-serif;
 
   /* Colors: one background, one text color, one accent */
   --bg: #fbf8f3;
